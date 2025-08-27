@@ -1,0 +1,175 @@
+/* General Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+body {
+  background-color: #ffffff;
+  color: #222;
+  line-height: 1.6;
+}
+h1, h2, h3 {
+  color: #0a3d91;
+}
+a {
+  text-decoration: none;
+  color: #0a3d91;
+}
+
+/* Header */
+header {
+  background: #0a3d91;
+  padding: 15px 30px;
+}
+header .logo {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #fff;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.nav-links a {
+  color: #fff;
+  font-weight: 500;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(to right, #0a3d91, #007bff);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+.hero .btn {
+  display: inline-block;
+  margin-top: 20px;
+  background: #fff;
+  color: #0a3d91;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.hero .btn:hover {
+  background: #f2f2f2;
+}
+
+/* About */
+.about {
+  padding: 60px 20px;
+  text-align: center;
+}
+.about-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.profile-pic img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 4px solid #0a3d91;
+  object-fit: cover;
+}
+.about-text {
+  max-width: 500px;
+}
+.about-illustration {
+  width: 300px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+/* Services */
+.services {
+  background: #f9f9f9;
+  padding: 60px 20px;
+  text-align: center;
+}
+.service-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.card {
+  background: #fff;
+  padding: 20px;
+  width: 280px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.card img {
+  width: 70px;
+}
+
+/* Portfolio */
+.portfolio {
+  padding: 60px 20px;
+  text-align: center;
+}
+.portfolio-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.portfolio-gallery img {
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Contact */
+.contact {
+  background: #f9f9f9;
+  padding: 60px 20px;
+  text-align: center;
+}
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 400px;
+  margin: auto;
+}
+.contact input, .contact textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.contact button {
+  background: #0a3d91;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.contact button:hover {
+  background: #0056b3;
+}
+.social-links {
+  margin-top: 20px;
+}
+
+/* Footer */
+footer {
+  background: #0a3d91;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
